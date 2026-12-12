@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sanr_quicksave",
+  "version": "1.0.0",
+  "name": "Sanr QuickSave",
+  "description": "为集成服务器（单人 / 对局域网开放）补上 /save 命令：手动保存世界、开关自动保存。原版的 /save-all 仅专用服务端可用。",
+  "authors": [
+    "Ansanr"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sanr.quicksave.QuickSave"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
